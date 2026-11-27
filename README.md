@@ -1,3 +1,5 @@
 ## System Architecture
 
-![System Architecture](Workflow2.jpg)
+<p align="center">
+  <img src="figures/Workflow2.jpg" alt="System Architecture" width="600">
+</p>
