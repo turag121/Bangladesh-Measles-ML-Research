@@ -1,3 +1,3 @@
 # Bangladesh-Measles-ML-Research## System Architecture
 
-![System Architecture](figures/system_architecture.png)
+![System Architecture](figures/Workflow2.jpg)
